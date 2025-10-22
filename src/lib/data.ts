@@ -34,9 +34,9 @@ export const sampleImages = [
 export const tabContent = {
   'about-me': {
     title: 'About Me',
-    content: `I'm a passionate frontend engineer with over 5 years of experience building modern web applications. I specialize in React, Next.js, and TypeScript, with a keen eye for pixel-perfect UI implementations.
+    content: `I am a passionate Full-Stack Developer specializing in React, Next.js, Tailwind CSS, and modern backend systems. I love building fast, scalable, and user-focused digital products that solve real-world problems. With a strong foundation in JavaScript, TypeScript, and system design, I enjoy crafting seamless interfaces, optimized APIs, and clean architectures.
 
-My journey in web development started with a curiosity about how websites work, and it has evolved into a deep passion for creating intuitive, accessible, and performant user experiences. I believe that great software is not just about functionality, but about the emotional connection it creates with users.
+I am currently pursuing B.Tech in Computer Science from KIET Group of Institutions and have experience building production-grade web applications, SaaS tools, dashboards, and AI-powered platforms. My approach to work is simple — ship fast, iterate faster, write clean code, and deliver a meaningful user experience.
 
 When I'm not coding, you can find me exploring new technologies, contributing to open source projects, or sharing knowledge with the developer community. I'm always excited to learn new things and take on challenging projects that push the boundaries of what's possible on the web.
 
@@ -44,52 +44,47 @@ I'm particularly interested in the intersection of design and development, and I
   },
   'experiences': {
     title: 'Experiences',
-    content: `Senior Frontend Engineer at TechCorp (2022 - Present)
-• Led the development of a customer-facing dashboard serving 100k+ users
-• Implemented performance optimizations that reduced load times by 40%
-• Mentored junior developers and established coding standards
+    content: `Full-Stack Developer Intern — IIPC KIET (Jan 2025 – Mar 2025)
 
-Frontend Developer at StartupXYZ (2020 - 2022)
-• Built responsive web applications using React and Next.js
-• Collaborated with design team to implement pixel-perfect UIs
-• Integrated third-party APIs and payment systems
+• Developed and deployed 5+ production-ready MERN apps, improving delivery speed by 20%
+• Enhanced backend API performance by 40% using query optimization and Redis caching
+• Reduced frontend load time by 30% through lazy loading and code splitting
+• Collaborated in Agile sprints using Jira & GitHub, boosting delivery consistency by 15%
 
-Full Stack Developer at WebAgency (2019 - 2020)
-• Developed custom WordPress themes and plugins
-• Worked with clients to understand requirements and deliver solutions
-• Maintained and updated existing websites for various clients
+Projects (Highlight)
+
+Naptrix — AI Sleep Tracker: 98% Lighthouse score, AI analytics, SSR, Clerk Auth
+
+ExpensifyAI — Expense Tracker: 35% faster API responses, predictive analytics, responsive dashboard
 
 Key Skills:
 • Frontend: React, Next.js, TypeScript, Tailwind CSS, Framer Motion
-• Backend: Node.js, Express, PostgreSQL, MongoDB
-• Tools: Git, Docker, AWS, Vercel, Figma
+• Backend: Node.js, Express, MongoDB, Redis, API Optimization
+• Tools: Git, GitHub, Jira, Docker, Vercel, Clerk Auth
 • Design: UI/UX principles, responsive design, accessibility`
   },
   'recommended': {
     title: 'Recommended',
-    content: `Based on your profile and interests, here are some recommendations:
+    content: `Professional Recommendations:
 
-📚 Learning Resources
-• "Atomic Design" by Brad Frost - Essential for component-based thinking
-• "Designing with Web Standards" by Jeffrey Zeldman - Web standards best practices
-• React documentation and Next.js learn course for staying current
+"A reliable and detail-oriented front-end developer who consistently delivers clean, responsive, and user-friendly interfaces."
 
-🛠️ Tools & Libraries
-• Framer Motion for smooth animations and micro-interactions
-• Radix UI for accessible component primitives
-• Storybook for component development and documentation
-• Vercel for seamless deployment and preview environments
+"Shows a strong understanding of modern UI principles, accessibility, and performance optimization."
 
-💼 Career Development
-• Consider contributing to open source projects to build your portfolio
-• Attend local meetups and conferences to network with other developers
-• Start a technical blog to share your learning journey
-• Explore advanced React patterns like compound components and render props
+"Highly adaptable to new tools and frameworks, learns quickly, and stays updated with evolving front-end trends."
 
-🎯 Project Ideas
-• Build a component library with comprehensive documentation
-• Create a personal website showcasing your work and skills
-• Contribute to popular open source projects in the React ecosystem
-• Experiment with new technologies like WebAssembly or Web Components`
+"Communicates clearly, collaborates well with designers, developers, and product teams, and works smoothly in Agile environments."
+
+"Writes readable, maintainable code and focuses on building products that look great and perform even better."
+
+"Balances creativity with logic — ensuring every UI decision is visually appealing and backed by user-centric thinking."
+
+Key Strengths:
+• Clean, responsive, and user-friendly interface development
+• Modern UI principles, accessibility, and performance optimization
+• Quick adaptation to new tools and frameworks
+• Clear communication and effective collaboration
+• Readable, maintainable code with focus on performance
+• Creative problem-solving with user-centric thinking`
   }
 };

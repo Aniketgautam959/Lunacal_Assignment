@@ -20,7 +20,7 @@ export function GalleryWidget() {
 
   const scrollLeft = () => {
     if (scrollContainerRef.current) {
-      const scrollAmount = 320; // Width of one image card + gap
+      const scrollAmount = 320; 
       scrollContainerRef.current.scrollBy({
         left: -scrollAmount,
         behavior: 'smooth'
@@ -64,7 +64,7 @@ export function GalleryWidget() {
     }
   };
 
-  // Clean up object URLs when component unmounts
+  
   useEffect(() => {
     return () => {
       images.forEach(img => {
@@ -83,10 +83,10 @@ export function GalleryWidget() {
           <Button
             onClick={handleAddImage}
             size="sm"
-            className="bg-[#EAEAEA] text-[#1E1E1E] hover:bg-[#B5B5B5] rounded-full px-4 py-2 h-8 text-sm font-medium transition-all duration-200 hover:scale-105 focus-visible:ring-2 focus-visible:ring-[#EAEAEA]/50 focus-visible:ring-offset-2 focus-visible:ring-offset-[#2A2A2A]"
+            className="bg-[#3A3A3A] text-white hover:bg-[#404040] rounded-[8px] px-8 py-3 h-11 text-sm font-medium uppercase tracking-wide transition-all duration-200 hover:scale-[1.02] focus-visible:ring-2 focus-visible:ring-[#EAEAEA]/50 focus-visible:ring-offset-2 focus-visible:ring-offset-[#2A2A2A] shadow-[inset_-1px_-1px_2px_rgba(0,0,0,0.4),inset_1px_1px_2px_rgba(255,255,255,0.05)] hover:shadow-[inset_-1px_-1px_3px_rgba(0,0,0,0.5),inset_1px_1px_3px_rgba(255,255,255,0.08)] active:shadow-[inset_1px_1px_2px_rgba(0,0,0,0.4),inset_-1px_-1px_2px_rgba(255,255,255,0.05)]"
           >
-            <Plus className="w-4 h-4 mr-1" />
-            Add Image
+            <Plus className="w-4 h-4 mr-2" />
+            + ADD IMAGE
           </Button>
           <div className="flex gap-2">
             <Button
