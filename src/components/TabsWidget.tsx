@@ -1,4 +1,4 @@
-'use client';
+ 'use client';
 
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -38,7 +38,7 @@ export function TabsWidget() {
 
   return (
     <Card className="w-full bg-[#2A2A2A] border-0 shadow-2xl shadow-black/20 rounded-[24px] p-6">
-      <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
+      <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full" id="main-tabs">
         <TabsList className="grid w-full grid-cols-3 bg-transparent p-0 h-12 gap-3 mb-6">
           {Object.entries(tabContent).map(([key, content]) => (
             <TabsTrigger

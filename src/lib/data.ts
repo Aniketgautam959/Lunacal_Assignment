@@ -1,33 +1,33 @@
 export const sampleImages = [
   {
     id: '1',
-    url: '/images/placeholder-1.jpg',
-    alt: 'Sample image 1'
+    url: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&h=300&fit=crop&crop=center',
+    alt: 'Modern building architecture'
   },
   {
     id: '2', 
-    url: '/images/placeholder-2.jpg',
-    alt: 'Sample image 2'
+    url: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&h=300&fit=crop&crop=center',
+    alt: 'Modern building architecture'
   },
   {
     id: '3',
-    url: '/images/placeholder-3.jpg', 
-    alt: 'Sample image 3'
+    url: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&h=300&fit=crop&crop=center',
+    alt: 'Modern building architecture'
   },
   {
     id: '4',
-    url: '/images/placeholder-4.jpg',
-    alt: 'Sample image 4'
+    url: 'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=400&h=300&fit=crop&crop=center',
+    alt: 'Contemporary architecture'
   },
   {
     id: '5',
-    url: '/images/placeholder-5.jpg',
-    alt: 'Sample image 5'
+    url: 'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=400&h=300&fit=crop&crop=center',
+    alt: 'Contemporary architecture'
   },
   {
     id: '6',
-    url: '/images/placeholder-6.jpg',
-    alt: 'Sample image 6'
+    url: 'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=400&h=300&fit=crop&crop=center',
+    alt: 'Contemporary architecture'
   }
 ];
 
